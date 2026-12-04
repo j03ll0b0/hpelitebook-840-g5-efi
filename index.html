@@ -22,7 +22,6 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--t
 .hero .btn:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(201,169,110,.35);}
 .hero .laptop-card{position:relative;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
 .hero .laptop-card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;filter:brightness(.92) contrast(1.05);}
-.hero .laptop-card .card-badge{position:absolute;top:18px;left:18px;background:rgba(201,169,110,.92);color:#0b0d10;font-family:'JetBrains Mono',monospace;font-weight:800;font-size:.78rem;padding:6px 14px;border-radius:99px;letter-spacing:.02em;box-shadow:0 4px 14px rgba(201,169,110,.25);}
 .hero .laptop-card .card-body{padding:22px 24px 24px;border-top:1px solid var(--border);}
 .hero .laptop-card .card-body h3{font-size:1.05rem;font-weight:700;letter-spacing:-.01em;}
 .hero .laptop-card .card-body p{font-size:.85rem;color:var(--text-dim);margin-top:6px;}
@@ -70,9 +69,7 @@ footer a{color:var(--accent);text-decoration:none;font-weight:600;}
       <a class="btn" href="#status">What Works &rarr;</a>
     </div>
     <div class="laptop-card">
-      <div style="position:absolute;bottom:8px;left:12px;background:rgba(0,0,0,.6);color:#ccc;padding:4px 10px;border-radius:6px;font-size:.7rem;font-family:'JetBrains Mono',monospace;">Reference screenshot from yusufklncc/HP-EliteBook-840-G5-Hackintosh (macOS Ventura); this EFI updated for Tahoe by j03ll0b0</div>
-      <img src="macOS_HP_EliteBook_840_G5.png" alt="HP EliteBook 840 G5 laptop" loading="eager">
-      <div class="card-badge">HP 840 G5</div>
+      <img src="macOS_HP_EliteBook_840_G5.png" alt="" loading="eager">
       <div class="card-body">
         <h3>HP EliteBook 840 G5</h3>
         <p>14" 1728x1080 · 16:10 · i5-7300U · 24 GB DDR4-2133 · Intel UHD 620 · Thunderbolt 3 · NVMe</p>
@@ -183,7 +180,7 @@ PciRoot(<span class="str">0x0</span>)/Pci(<span class="str">0x1C,0x4</span>)/Pci
       </a>
       <a class="ref-card" href="https://github.com/tblesshack/HP-EliteBook-840-G5-Opencore" target="_blank" rel="noopener noreferrer">
         <h5>tblesshack / HP-EliteBook-840-G5-Opencore</h5>
-        <span>Sonoma / Tahoe build for HP EliteBook 840 G5</span>
+        <span>Tahoe build for HP EliteBook 840 G5</span>
       </a>
     </div>
   </section>
