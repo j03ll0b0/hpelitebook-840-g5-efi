@@ -9,7 +9,7 @@
 <p align="center">Created & supported by jellobo</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/macOS-Sonoma%20%2B-9cf" width="130"/>
+  <img src="https://img.shields.io/badge/macOS-Tahoe-9cf" width="130"/>
   <img src="https://img.shields.io/badge/OpenCore-1.0.8-9cf" width="130"/>
   <img src="https://github.com/j03ll0b0/hpelitebook-840-g5-efi/releases/download/latest/EFI.svg" width="115"/>
 </p>
