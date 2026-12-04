@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HP EliteBook 840 G5 — OpenCore EFI (macOS Tahoe)</title>
+<title>HP EliteBook 840 G5 — OpenCore EFI (macOS Sonoma+)</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800;900&family=JetBrains+Mono:wght@400;600&display=swap');
 :root{--bg:#0b0d10;--surface:#12141a;--surface-2:#181a23;--text:#e8e6e3;--text-dim:#9fa0a8;--accent:#c9a96e;--accent-2:#6ea0c9;--green:#6ec97a;--red:#c96e6e;--border:#23242e;--radius:16px;--shadow:0 24px 60px rgba(0,0,0,.65);}
@@ -63,15 +63,15 @@ footer a{color:var(--accent);text-decoration:none;font-weight:600;}
   <div class="hero-inner">
     <div>
       <h1><em>OpenCore EFI</em> <span class="accent-title">HP EliteBook 840 G5</span></h1>
-      <p class="subtitle">Clean, reliable OpenCore EFI for macOS <strong>Tahoe</strong>. Thunderbolt 3 at full 10 Gbps, HDMI mirror, sleep, audio, Wi-Fi and Bluetooth — all working.</p>
+      <p class="subtitle">Clean, reliable OpenCore EFI for macOS <strong>Sonoma+</strong>. Thunderbolt 3 at full 10 Gbps, HDMI mirror, sleep, audio, Wi-Fi and Bluetooth — all working.</p>
       <div class="tags">
-        <span>macOS Tahoe</span><span>OpenCore 1.0.8</span><span>HP 840 G5</span><span>Thunderbolt 3</span><span>i5-7300U</span>
+        <span>macOS Sonoma+</span><span>OpenCore 1.0.8</span><span>HP 840 G5</span><span>Thunderbolt 3</span><span>i5-7300U</span>
       </div>
       <a class="btn" href="#status">What Works &rarr;</a>
     </div>
     <div class="laptop-card">
-      <div style="position:absolute;bottom:8px;left:12px;background:rgba(0,0,0,.6);color:#ccc;padding:4px 10px;border-radius:6px;font-size:.7rem;font-family:'JetBrains Mono',monospace;">Image: reference project (yusufklncc) — macOS Ventura screen shown; this EFI is updated for Tahoe by j03ll0b0</div>
-      <img src="/tmp/ref_image.jpg" alt="HP EliteBook 840 G5 laptop" loading="eager">
+      <div style="position:absolute;bottom:8px;left:12px;background:rgba(0,0,0,.6);color:#ccc;padding:4px 10px;border-radius:6px;font-size:.7rem;font-family:'JetBrains Mono',monospace;">Reference screenshot from yusufklncc/HP-EliteBook-840-G5-Hackintosh (macOS Ventura); this EFI updated for Sonoma+ by j03ll0b0</div>
+      <img src="macOS_HP_EliteBook_840_G5.png" alt="HP EliteBook 840 G5 laptop" loading="eager">
       <div class="card-badge">HP 840 G5</div>
       <div class="card-body">
         <h3>HP EliteBook 840 G5</h3>
@@ -86,11 +86,11 @@ footer a{color:var(--accent);text-decoration:none;font-weight:600;}
   <section id="about" aria-label="About this EFI">
     <h2><span class="dot"></span> About this EFI</h2>
     <p style="color:var(--text-dim);font-size:1.05rem;line-height:1.75;max-width:720px;">
-      This is a production OpenCore EFI built for the <strong>HP EliteBook 840 G5</strong> running <strong>macOS Tahoe</strong>. It is derived from the well-known open-source projects by <strong>yusufklncc</strong>, <strong>kmasterycsl</strong>, and <strong>timbachmann</strong> (see references below). The build emphasizes stability: sleep works reliably, Thunderbolt 3 operates at full bandwidth, and HDMI mirror mode displays correctly .
+      This is a production OpenCore EFI built for the <strong>HP EliteBook 840 G5</strong> running <strong>macOS Sonoma+</strong>. It is derived from the well-known open-source projects by <strong>yusufklncc</strong>, <strong>kmasterycsl</strong>, and <strong>timbachmann</strong> (see references below). The build emphasizes stability: sleep works reliably, Thunderbolt 3 operates at full bandwidth, and HDMI mirror mode displays correctly .
     </p>
     <div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap;">
       <span style="font-family:'JetBrains Mono',monospace;font-size:.78rem;background:var(--surface-2);padding:6px 14px;border-radius:8px;border:1px solid var(--border);color:var(--text-dim);">OpenCore 1.0.8</span>
-      <span style="font-family:'JetBrains Mono',monospace;font-size:.78rem;background:var(--surface-2);padding:6px 14px;border-radius:8px;border:1px solid var(--border);color:var(--text-dim);">macOS 26 Tahoe</span>
+      <span style="font-family:'JetBrains Mono',monospace;font-size:.78rem;background:var(--surface-2);padding:6px 14px;border-radius:8px;border:1px solid var(--border);color:var(--text-dim);">macOS (Sonoma+)</span>
       <span style="font-family:'JetBrains Mono',monospace;font-size:.78rem;background:var(--surface-2);padding:6px 14px;border-radius:8px;border:1px solid var(--border);color:var(--text-dim);">SMBIOS MacBookPro16,4</span>
       <span style="font-family:'JetBrains Mono',monospace;font-size:.78rem;background:var(--surface-2);padding:6px 14px;border-radius:8px;border:1px solid var(--border);color:var(--text-dim);">NVMe SSD</span>
     </div>
@@ -100,7 +100,7 @@ footer a{color:var(--accent);text-decoration:none;font-weight:600;}
     <h2><span class="dot"></span> Clean Config Note</h2>
     <p style="color:var(--text-dim);font-size:.95rem;line-height:1.65;margin-bottom:14px;">Sensitive identifiers in <code>config.plist</code> have been replaced with placeholders before publication. Fill in your own values before booting:</p>
     <div class="code-block">
-<span class="comment"># PlatformInfo &rarr; Generic — must be unique per machine</span>
+<span class="comment"># PlatformInfo → Generic — must be unique per machine</span>
 <span class="key">MLB</span>: <span class="str">"&lt;PLACEHOLDER_MLB&gt;"</span>  <span class="comment">← your Main Logic Board serial</span>
 <span class="key">ROM</span>: <span class="str">"&lt;PLACEHOLDER_ROM&gt;"</span>  <span class="comment">← base64 Ethernet MAC / ROM</span>
 <span class="key">SystemSerialNumber</span>: <span class="str">"&lt;PLACEHOLDER_SERIAL&gt;"</span>
@@ -125,7 +125,7 @@ footer a{color:var(--accent);text-decoration:none;font-weight:600;}
         <tr><td>NVMe SSD</td><td><span class="ok">OK</span></td><td>NVMe SSD — APST workaround included via NVMeFix</td></tr>
         <tr><td>Battery / Charging</td><td><span class="ok">OK</span></td><td>SMCBatteryManager, accurate percentage</td></tr>
         <tr><td>Keyboard / Trackpad</td><td><span class="ok">OK</span></td><td>VoodooPS2 + VoodooI2C, gestures work</td></tr>
-        <tr><td>Ethernet</td><td><span class="ok">OK</span></td><td>Intel I219-LM works fine with standard IntelMausi.kext (not VT-d aware); VT-d aware version confirmed not working well on Tahoe, works on Sequoia (Ventura unverified)</td></tr>
+        <tr><td>Ethernet</td><td><span class="ok">OK</span></td><td>Intel I219-LM works fine with standard IntelMausi.kext (not VT-d aware); VT-d aware version confirmed not working well on Sonoma+, works on Sequoia (Ventura unverified)</td></tr>
         <tr><td>HDMI External</td><td><span class="ok">OK</span></td><td>Mirror mode confirmed</td></tr>
       </tbody>
     </table>
@@ -155,7 +155,7 @@ footer a{color:var(--accent);text-decoration:none;font-weight:600;}
 
   <section id="thunderbolt-hdmi" aria-label="Thunderbolt and HDMI details">
     <h2><span class="dot"></span> Thunderbolt 3 & HDMI Details</h2>
-    <p style="color:var(--text-dim);font-size:.95rem;line-height:1.7;margin-bottom:18px;">Thunderbolt operates at full PCIe 3.0 x4 speed — sustained transfers above 10 Gbps have been verified with external NVMe enclosures. SSDT-TB3.aml ensures device-tree exposure. DMAR.aml is present (VT-d / IOMMU table). Any link between DMAR and Thunderbolt behavior has not been independently verified; the user stayed on Tahoe and did not test previous macOS versions for this interaction.</p>
+    <p style="color:var(--text-dim);font-size:.95rem;line-height:1.7;margin-bottom:18px;">Thunderbolt operates at full PCIe 3.0 x4 speed — sustained transfers above 10 Gbps have been verified with external NVMe enclosures. SSDT-TB3.aml ensures device-tree exposure. DMAR.aml is present (VT-d / IOMMU table). Any link between DMAR and Thunderbolt behavior has not been independently verified; the user stayed on Sonoma+ and did not test previous macOS versions for this interaction.</p>
     <p style="color:var(--text-dim);font-size:.95rem;line-height:1.7;margin-bottom:18px;">HDMI mirror mode works correctly. The external display receives the same signal as the internal panel. Framebuffer properties (enable-hdmi-dividers-fix, AAPL,GfxYTile, framebuffer settings) are configured for compatibility.</p>
     <div class="code-block" style="margin-top:16px;">
 <span class="comment"># DeviceProperties — Thunderbolt 3 Controller</span>
@@ -183,7 +183,7 @@ PciRoot(<span class="str">0x0</span>)/Pci(<span class="str">0x1C,0x4</span>)/Pci
       </a>
       <a class="ref-card" href="https://github.com/tblesshack/HP-EliteBook-840-G5-Opencore" target="_blank" rel="noopener noreferrer">
         <h5>tblesshack / HP-EliteBook-840-G5-Opencore</h5>
-        <span>Sonoma / Tahoe build for HP EliteBook 840 G5</span>
+        <span>Sonoma+ build for HP EliteBook 840 G5</span>
       </a>
     </div>
   </section>
@@ -203,14 +203,14 @@ PciRoot(<span class="str">0x0</span>)/Pci(<span class="str">0x1C,0x4</span>)/Pci
         <tr><td>SMCSuperIO.kext</td><td><span class="ok">ON</span></td><td>Super I/O monitoring</td></tr>
         <tr><td>SMCBatteryManager.kext</td><td><span class="ok">ON</span></td><td>Battery reporting</td></tr>
         <tr><td>SMCLightSensor.kext</td><td><span class="ok">ON</span></td><td>Ambient light sensor — not confirmed if needed</td></tr>
-        <tr><td>AMFIPass.kext</td><td><span class="ok">ON</span></td><td>AMFI pass — follows OCLP tutorial, not exclusive to Tahoe</td></tr>
+        <tr><td>AMFIPass.kext</td><td><span class="ok">ON</span></td><td>AMFI pass — follows OCLP tutorial, not exclusive to Sonoma+</td></tr>
         <tr><td>IOSkywalkFamily.kext</td><td><span class="ok">ON</span></td><td>Skywalk network stack (Intel Wi-Fi) — present because follows updated OCLP tutorial in active maintenance</td></tr>
         <tr><td>IO80211FamilyLegacy.kext</td><td><span class="ok">ON</span></td><td>Legacy 802.11 framework (base) — present because follows updated OCLP tutorial in active maintenance</td></tr>
         <tr><td>AirPortBrcmNIC.kext</td><td><span class="warn">OFF</span></td><td>Not needed; present in files but disabled</td></tr>
         <tr><td>AirportItlwm.kext</td><td><span class="ok">ON</span></td><td>Intel Wi-Fi driver (8265 / 8275)</td></tr>
         <tr><td>itlwm.kext</td><td><span class="warn">OFF</span></td><td>Direct itlwm — disabled</td></tr>
         <tr><td>Intel Bluetooth (3 kexts)</td><td><span class="ok">ON</span></td><td>IntelBluetoothFirmware + BlueToolFixup + IntelBTPatcher</td></tr>
-        <tr><td>IntelMausiEthernet.kext</td><td><span class="warn">OFF</span></td><td>Ethernet version with VT-d/IOMMU awareness; confirmed not working well on Tahoe; works on previous macOS versions such as Sequoia (Ventura unverified)</td></tr>
+        <tr><td>IntelMausiEthernet.kext</td><td><span class="warn">OFF</span></td><td>Ethernet version with VT-d/IOMMU awareness; confirmed not working well on Sonoma+; works on previous macOS versions such as Sequoia (Ventura unverified)</td></tr>
         <tr><td>IntelMausi.kext</td><td><span class="ok">ON</span></td><td>Ethernet I219-LM driver (standard version without VT-d/IOMMU support)</td></tr>
         <tr><td>HoRNDIS.kext</td><td><span class="ok">ON</span></td><td>USB tethering / RNDIS support</td></tr>
         <tr><td>CpuTscSync.kext</td><td><span class="warn">OFF</span></td><td>TSC sync — a discreción; probado sin mejora visible, desactivado por defecto</td></tr>
@@ -250,7 +250,7 @@ EFI/
 </main>
 
 <footer>
-  <p>HP EliteBook 840 G5 OpenCore EFI · macOS Tahoe · Created & supported by jellobo · Built on open-source work by yusufklncc, kmasterycsl, timbachmann, tblesshack</p>
+  <p>HP EliteBook 840 G5 OpenCore EFI · macOS Sonoma+ · Created & supported by jellobo · <a href="https://github.com/j03ll0b0/hpelitebook-840-g5-efi" target="_blank" rel="noopener noreferrer">Project on GitHub</a> · Built on open-source work by yusufklncc, kmasterycsl, timbachmann, tblesshack</p>
   <p style="margin-top:8px;">Sensitive identifiers removed. Placeholders in <code>config.plist</code> must be replaced with your own before use.</p>
 </footer>
 
